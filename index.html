@@ -756,7 +756,16 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px soli
     <textarea id="diary" style="margin-top:8px" placeholder="1. On Monday my friend called me out of the blue…"></textarea></div>
 </section>
 </main>
-<footer><div class="wrap">Facts in this lesson come from Ukrainian media interviews and press releases published between 2023 and 2025.</div></footer>
+<style>
+.made{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.made p{margin:0;color:var(--text);font-size:17px}
+.made b{font-family:var(--display);font-weight:900;color:var(--gold)}
+.made .btn{text-decoration:none;display:inline-block}
+</style>
+<footer><div class="wrap">
+  <div class="screen made"><p>Lesson made by <b>Anastasiia Hrokhovska</b><br>ANEI English · interactive English lessons</p><a class="btn dark" href="https://t.me/anei_english">Telegram channel @anei_english ↗</a></div>
+  Facts in this lesson come from Ukrainian media interviews and press releases published between 2023 and 2025.
+</div></footer>
 
 <script>
 const $=s=>document.querySelector(s), el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
