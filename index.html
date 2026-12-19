@@ -22,6 +22,9 @@ html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 var(--body);
   background-image:radial-gradient(900px 500px at 85% 4%,rgba(36,56,255,.28),transparent 60%),radial-gradient(700px 500px at 0% 38%,rgba(36,56,255,.14),transparent 60%),radial-gradient(800px 600px at 100% 72%,rgba(255,90,79,.08),transparent 60%);background-attachment:scroll}
 img{max-width:100%;display:block}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px circle at var(--mx,50%) var(--my,-20%),rgba(36,56,255,.5),rgba(36,56,255,.16) 45%,transparent 70%);transition:background .12s}
+.task,.tcard,.cmp article,.gap,.tl li{transition:border-color .2s,box-shadow .2s,transform .2s}
+.task:hover,.tcard:hover,.cmp article:hover,.gap:hover,.tl li:hover{border-color:var(--ultra);box-shadow:0 20px 60px -24px rgba(36,56,255,.95)}
 h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;line-height:1.1;margin:0}
 a{color:var(--ultra-soft)}
 button,select,textarea,input{font:inherit;color:inherit}
@@ -112,11 +115,11 @@ ol.talk{margin:0;padding-left:24px} ol.talk li{padding:7px 0} ol.talk li::marker
 <main class="wrap">
 
 <style>
-.warm{display:grid;grid-template-columns:1fr 280px;gap:20px;align-items:stretch}
+.warm{display:grid;grid-template-columns:1fr 380px;gap:20px;align-items:stretch}
 @media (max-width:800px){.warm{grid-template-columns:1fr}.warm>img{display:none}}
-.warm>img{border-radius:18px;height:100%;width:100%;object-fit:cover}
+.warm>img{border-radius:18px;height:100%;width:100%;object-fit:cover;object-position:center top;min-height:0}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.tile{aspect-ratio:1.35;border:0;border-radius:16px;font:900 clamp(22px,4vw,32px) var(--display);background:var(--ultra);color:#fff;transition:transform .15s}
+.tile{aspect-ratio:1.7;border:0;border-radius:16px;font:900 clamp(22px,4vw,32px) var(--display);background:var(--ultra);color:#fff;transition:transform .15s}
 .tile:nth-child(3n+2){background:var(--gold);color:#07080d}
 .tile:nth-child(5n+4){background:var(--red);color:#07080d}
 .tile:nth-child(7n+6){background:var(--panel2);color:var(--ultra-soft);box-shadow:inset 0 0 0 2px var(--ultra)}
@@ -132,7 +135,7 @@ ol.talk{margin:0;padding-left:24px} ol.talk li{padding:7px 0} ol.talk li::marker
     <div><div class="tiles" id="tiles"></div>
       <div class="screen qbox" id="qbox" aria-live="polite"><b>?</b><span>Your question appears here.</span></div>
       <div class="foot"><button class="btn ghost" id="warmRnd" type="button">🎲 Surprise me</button></div></div>
-    <img src="img/duo.jpg" alt="Golubenko and YAKTAK standing back to back">
+    <img src="img/g_stand.jpg" alt="Golubenko standing against a black background">
   </div>
 </section>
 
@@ -152,8 +155,8 @@ ol.talk{margin:0;padding-left:24px} ol.talk li{padding:7px 0} ol.talk li::marker
 .cols2{columns:2;column-gap:36px}.cols2 .q{break-inside:avoid}
 @media (max-width:760px){.cols2{columns:1}}
 .faces figure{margin:0;position:relative;border-radius:18px;overflow:hidden}
-.faces img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:top}
-.faces figcaption{position:absolute;left:14px;bottom:14px;font:900 13px var(--display);letter-spacing:.1em;background:#07080d;padding:7px 12px;border-radius:6px}
+.faces img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top}
+.faces figcaption{position:absolute;left:14px;top:14px;font:900 13px var(--display);letter-spacing:.1em;background:#07080d;padding:7px 12px;border-radius:6px}
 </style>
 <section id="guess">
   <div class="sh"><span class="num">02</span><div><p class="tag">5 minutes</p><h2>👀 Who is it?</h2></div></div>
@@ -762,6 +765,9 @@ const pad=i=>String(i+1).padStart(2,'0'), rnd=n=>Math.floor(Math.random()*n);
 let score=0,total=0;const won=new Set();
 const addTotal=n=>{total+=n;$('#total').textContent=total};
 const win=k=>{if(!won.has(k)){won.add(k);score++;$('#score').textContent=score}};
+
+/* background follows the pointer */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)addEventListener('pointermove',e=>{const r=document.documentElement.style;r.setProperty('--mx',e.clientX+'px');r.setProperty('--my',e.clientY+'px')},{passive:true});
 
 /* warm-up */
 const warm=["What was the last song you listened to today? Why that one?","Do you listen to more Ukrainian or more foreign music? Has that changed in the last few years?","Describe the best concert you have ever been to, or the one you dream of.","Which song is stuck in your head at the moment?","How do you usually find new music: TikTok, friends, playlists, radio?","Is there a song that always changes your mood? How?","What do you know about Golubenko and YAKTAK already? Tell me three things or make three guesses.","If you could spend one day with any musician, who would it be and what would you do?","What music did you love at 12 that you are a little embarrassed about now?","Which song would be the soundtrack of your life this month?","Do you listen to the lyrics or mostly to the melody?","Have you ever learned a song by heart? Which one?","What music do your parents listen to? Do you like any of it?","Which is better: one favourite artist for years, or a new favourite every month?","Which Ukrainian artist would you show to a foreign friend first?","Can you work or study with music on? What kind?"];
