@@ -22,7 +22,7 @@ html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 var(--body);
   background-image:radial-gradient(900px 500px at 85% 4%,rgba(36,56,255,.28),transparent 60%),radial-gradient(700px 500px at 0% 38%,rgba(36,56,255,.14),transparent 60%),radial-gradient(800px 600px at 100% 72%,rgba(255,90,79,.08),transparent 60%);background-attachment:scroll}
 img{max-width:100%;display:block}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px circle at var(--mx,50%) var(--my,-20%),rgba(36,56,255,.5),rgba(36,56,255,.16) 45%,transparent 70%);transition:background .12s}
+.glow{position:fixed;left:0;top:0;width:900px;height:900px;margin:-450px 0 0 -450px;border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(circle,rgba(36,56,255,.55),rgba(36,56,255,.2) 40%,transparent 68%);will-change:transform;transform:translate3d(50vw,-200px,0)}
 .task,.tcard,.cmp article,.gap,.tl li{transition:border-color .2s,box-shadow .2s,transform .2s}
 .task:hover,.tcard:hover,.cmp article:hover,.gap:hover,.tl li:hover{border-color:var(--ultra);box-shadow:0 20px 60px -24px rgba(36,56,255,.95)}
 h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;line-height:1.1;margin:0}
@@ -767,7 +767,9 @@ const addTotal=n=>{total+=n;$('#total').textContent=total};
 const win=k=>{if(!won.has(k)){won.add(k);score++;$('#score').textContent=score}};
 
 /* background follows the pointer */
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)addEventListener('pointermove',e=>{const r=document.documentElement.style;r.setProperty('--mx',e.clientX+'px');r.setProperty('--my',e.clientY+'px')},{passive:true});
+{const g=el('div','glow');g.setAttribute('aria-hidden','true');document.body.prepend(g);let tx=innerWidth/2,ty=-200,cx=tx,cy=ty,on=false;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const step=()=>{cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;g.style.transform=`translate3d(${cx}px,${cy}px,0)`;if(Math.abs(tx-cx)+Math.abs(ty-cy)>.5)requestAnimationFrame(step);else on=false};
+ addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;if(still){cx=tx;cy=ty;g.style.transform=`translate3d(${cx}px,${cy}px,0)`}else if(!on){on=true;requestAnimationFrame(step)}},{passive:true})}
 
 /* warm-up */
 const warm=["What was the last song you listened to today? Why that one?","Do you listen to more Ukrainian or more foreign music? Has that changed in the last few years?","Describe the best concert you have ever been to, or the one you dream of.","Which song is stuck in your head at the moment?","How do you usually find new music: TikTok, friends, playlists, radio?","Is there a song that always changes your mood? How?","What do you know about Golubenko and YAKTAK already? Tell me three things or make three guesses.","If you could spend one day with any musician, who would it be and what would you do?","What music did you love at 12 that you are a little embarrassed about now?","Which song would be the soundtrack of your life this month?","Do you listen to the lyrics or mostly to the melody?","Have you ever learned a song by heart? Which one?","What music do your parents listen to? Do you like any of it?","Which is better: one favourite artist for years, or a new favourite every month?","Which Ukrainian artist would you show to a foreign friend first?","Can you work or study with music on? What kind?"];
