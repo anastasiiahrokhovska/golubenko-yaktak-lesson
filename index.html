@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golubenko × YAKTAK lesson</title>
+<meta name="claude:search" content="An interactive English lesson for B1–B2 learners about the Ukrainian singers Golubenko and YAKTAK and their song Ультрамарин. Students do a sixteen-question warm-up, a guessing quiz, a reading with a find-the-word task, vocabulary matching, a timeline, colour idioms, detailed grammar on Past Simple and Present Perfect and on comparing people, speaking games and a large homework block. Dark page with ultramarine blue, gold and red accents and photos of the artists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* layout: dark stage with blue light; every part opens with a giant outlined number; ultramarine "screens" hold the big moments; gold = Golubenko, red = YAKTAK */
+  --ink:#06070c; --panel:#10121c; --panel2:#181b2a; --line:#2a2f47;
+  --text:#f0f2fa; --muted:#9ea4bf;
+  --ultra:#2438ff; --ultra-deep:#1220b8; --ultra-soft:#9aa7ff;
+  --gold:#f3dd9a; --red:#ff5a4f; --ok:#3ddc97; --bad:#ff6b6b;
+  --display:"Unbounded","Arial Black",sans-serif; --body:"Onest","Segoe UI",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 var(--body);
+  background-image:radial-gradient(900px 500px at 85% 4%,rgba(36,56,255,.28),transparent 60%),radial-gradient(700px 500px at 0% 38%,rgba(36,56,255,.14),transparent 60%),radial-gradient(800px 600px at 100% 72%,rgba(255,90,79,.08),transparent 60%);background-attachment:scroll}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;line-height:1.1;margin:0}
+a{color:var(--ultra-soft)}
+button,select,textarea,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+section{padding:70px 0 20px}
+.sh{display:flex;gap:18px;align-items:flex-end;margin-bottom:14px}
+.sh .num{font:900 clamp(64px,13vw,128px)/.8 var(--display);color:transparent;-webkit-text-stroke:2px var(--ultra);letter-spacing:-.04em}
+.sh h2{font-size:clamp(24px,4.2vw,40px);font-weight:900}
+.tag{display:inline-block;font:700 11px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;background:var(--gold);color:#07080d;padding:6px 10px;border-radius:6px;margin-bottom:10px;transform:rotate(-2deg)}
+h3{font-size:17px;font-weight:700;margin:40px 0 6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h3 .t{font-size:11px;letter-spacing:.1em;background:var(--ultra);color:#fff;padding:5px 9px;border-radius:6px;text-transform:uppercase}
+.lead{color:var(--muted);max-width:64ch;margin:0 0 20px}
+.lead b{color:var(--text)}
+.task{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:14px;box-shadow:0 20px 50px -30px rgba(36,56,255,.6)}
+.screen{background:linear-gradient(160deg,var(--ultra-deep),var(--ultra) 55%,#5466ff);border-radius:22px;padding:26px;margin-top:14px;box-shadow:0 30px 70px -30px rgba(36,56,255,.9)}
+.btn{background:var(--ultra);border:0;border-radius:999px;padding:11px 20px;font-weight:700;color:#fff;transition:transform .15s}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text);font-weight:500}
+.btn.dark{background:#07080d}
+.btn.gold{background:var(--gold);color:#07080d}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.result{margin-left:10px;color:var(--muted)}
+.foot{margin-top:16px;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+ol.talk{margin:0;padding-left:24px} ol.talk li{padding:7px 0} ol.talk li::marker{font-family:var(--display);font-size:13px;color:var(--ultra-soft)}
+.uk{color:var(--gold);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(6,7,12,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:14px;align-items:center;height:52px}
+.nav .logo{font:900 12px var(--display);letter-spacing:.06em;white-space:nowrap;background:var(--ultra);padding:6px 9px;border-radius:6px}
+.nav .links{display:flex;gap:2px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none}
+.nav .links a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.nav .links a:hover{background:var(--panel2);color:var(--text)}
+.score{font:700 13px var(--display);white-space:nowrap;color:var(--gold);font-variant-numeric:tabular-nums}
+</style>
+<nav class="nav"><div class="wrap">
+  <span class="logo">G × Y</span>
+  <div class="links">
+    <a href="#warm-up">Warm-up</a><a href="#guess">Guess</a><a href="#reading">Reading</a><a href="#words">Words</a><a href="#timeline">Timeline</a><a href="#song">Song</a><a href="#tenses">Tenses</a><a href="#comparing">Comparing</a><a href="#speaking">Speaking</a><a href="#homework">Homework</a>
+  </div>
+  <span class="score" aria-live="polite">★ <span id="score">0</span> / <span id="total">0</span></span>
+</div></nav>
+
+<style>
+.hero{padding:30px 0 0}
+.hero-panel{background:linear-gradient(165deg,#0f1cae 0%,var(--ultra) 42%,#6b7bff 100%);border-radius:28px;padding:38px 34px 0;overflow:hidden;position:relative;box-shadow:0 40px 100px -40px rgba(36,56,255,.95)}
+.hero-panel::before{content:"УЛЬТРАМАРИН";position:absolute;right:-20px;bottom:150px;font:900 clamp(60px,13vw,150px)/1 var(--display);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);white-space:nowrap;pointer-events:none}
+.hero h1{font-size:clamp(34px,8.4vw,88px);font-weight:900;letter-spacing:-.03em;color:#fff;position:relative}
+.hero h1 span{display:block}
+.hero h1 .x{font-weight:500;font-size:.45em;color:var(--gold);margin:.1em 0}
+.hero .tag{background:#07080d;color:var(--gold)}
+.hero .sub{font-size:19px;max-width:44ch;margin:18px 0 0;color:#eef0ff;position:relative}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;position:relative}
+.hero .chips span{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:5px 12px;font-size:14px;background:rgba(7,8,13,.18)}
+.hero .people{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:44px;position:relative}
+.hero .people figure{margin:0;flex:1;min-width:0;display:flex;flex-direction:column;align-items:center}
+.hero .people img{max-height:400px;width:auto;filter:drop-shadow(0 20px 30px rgba(0,0,30,.5))}
+.hero .people figcaption{order:-1;font:900 12px var(--display);letter-spacing:.12em;margin-bottom:16px;background:#07080d;border-radius:6px;padding:7px 12px}
+.hero .people figure:first-child figcaption{color:var(--gold);transform:rotate(-3deg)}
+.hero .people figure:last-child figcaption{color:var(--red);transform:rotate(3deg)}
+.ticker{overflow:hidden;border-block:1px solid var(--line);margin-top:34px;padding:12px 0;white-space:nowrap}
+.ticker div{display:inline-block;animation:tick 40s linear infinite;font:900 14px var(--display);letter-spacing:.14em;color:var(--ultra-soft)}
+.ticker b{color:var(--gold);margin:0 14px;font-weight:900}
+@keyframes tick{to{transform:translateX(-50%)}}
+</style>
+<header class="hero wrap">
+  <div class="hero-panel">
+    <p class="tag">English lesson · B1–B2</p>
+    <h1><span>Golubenko</span><span class="x">×</span><span>YAKTAK</span></h1>
+    <p class="sub">Two singers, both born in 2005, and one very blue song. Today you talk about music in English.</p>
+    <div class="chips"><span>13 new words</span><span>Reading</span><span>8 colour idioms</span><span>Past Simple vs Present Perfect</span><span>Both, neither, whereas</span><span>Lots of speaking</span></div>
+    <div class="people">
+      <figure><img src="img/cut_g.webp" alt="Golubenko with blond hair in a black leather jacket"><figcaption>GOLUBENKO</figcaption></figure>
+      <figure><img src="img/cut_y.webp" alt="YAKTAK with dark hair in a black suit"><figcaption>YAKTAK</figcaption></figure>
+    </div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div>GOLUBENKO <b>×</b> YAKTAK <b>×</b> УЛЬТРАМАРИН <b>×</b> GO VIRAL <b>×</b> OUT OF THE BLUE <b>×</b> HAVE YOU EVER? <b>×</b> GOLUBENKO <b>×</b> YAKTAK <b>×</b> УЛЬТРАМАРИН <b>×</b> GO VIRAL <b>×</b> OUT OF THE BLUE <b>×</b> HAVE YOU EVER? <b>×</b> GOLUBENKO <b>×</b> YAKTAK <b>×</b> УЛЬТРАМАРИН <b>×</b> GO VIRAL <b>×</b> OUT OF THE BLUE <b>×</b> HAVE YOU EVER? <b>×</b> GOLUBENKO <b>×</b> YAKTAK <b>×</b> УЛЬТРАМАРИН <b>×</b> GO VIRAL <b>×</b> OUT OF THE BLUE <b>×</b> HAVE YOU EVER? <b>×</b> </div></div>
+
+<main class="wrap">
+
+<style>
+.warm{display:grid;grid-template-columns:1fr 280px;gap:20px;align-items:stretch}
+@media (max-width:800px){.warm{grid-template-columns:1fr}.warm>img{display:none}}
+.warm>img{border-radius:18px;height:100%;width:100%;object-fit:cover}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tile{aspect-ratio:1.35;border:0;border-radius:16px;font:900 clamp(22px,4vw,32px) var(--display);background:var(--ultra);color:#fff;transition:transform .15s}
+.tile:nth-child(3n+2){background:var(--gold);color:#07080d}
+.tile:nth-child(5n+4){background:var(--red);color:#07080d}
+.tile:nth-child(7n+6){background:var(--panel2);color:var(--ultra-soft);box-shadow:inset 0 0 0 2px var(--ultra)}
+.tile:hover{transform:translateY(-3px) rotate(-2deg)}
+.tile.used{opacity:.28;transform:none}
+.qbox{margin-top:14px;font-size:21px;font-weight:500;min-height:96px;display:flex;align-items:center;gap:16px}
+.qbox b{font:900 40px var(--display);color:var(--gold)}
+</style>
+<section id="warm-up">
+  <div class="sh"><span class="num">01</span><div><p class="tag">7 minutes</p><h2>🔥 Warm-up: pick a number</h2></div></div>
+  <p class="lead">Choose a number. Answer the question for at least 30 seconds. Then choose the next one.</p>
+  <div class="warm">
+    <div><div class="tiles" id="tiles"></div>
+      <div class="screen qbox" id="qbox" aria-live="polite"><b>?</b><span>Your question appears here.</span></div>
+      <div class="foot"><button class="btn ghost" id="warmRnd" type="button">🎲 Surprise me</button></div></div>
+    <img src="img/duo.jpg" alt="Golubenko and YAKTAK standing back to back">
+  </div>
+</section>
+
+<style>
+.q{padding:16px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:0}
+.q p{margin:0 0 10px}
+.n{font:700 12px var(--display);color:var(--ultra-soft);margin-right:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:7px 16px}
+.opt:hover{border-color:var(--ultra-soft)}
+.opt.ok{background:rgba(61,220,151,.16);border-color:var(--ok);color:var(--ok)}
+.opt.bad{background:rgba(255,107,107,.14);border-color:var(--bad);color:var(--bad)}
+.q.done .opt{cursor:default}
+.note{display:none;margin:10px 0 0;color:var(--muted);font-size:15px}
+.q.done .note{display:block}
+.cols2{columns:2;column-gap:36px}.cols2 .q{break-inside:avoid}
+@media (max-width:760px){.cols2{columns:1}}
+.faces figure{margin:0;position:relative;border-radius:18px;overflow:hidden}
+.faces img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:top}
+.faces figcaption{position:absolute;left:14px;bottom:14px;font:900 13px var(--display);letter-spacing:.1em;background:#07080d;padding:7px 12px;border-radius:6px}
+</style>
+<section id="guess">
+  <div class="sh"><span class="num">02</span><div><p class="tag">5 minutes</p><h2>👀 Who is it?</h2></div></div>
+  <p class="lead">Read each fact and guess who it is about. You check your guesses in the reading.</p>
+  <div class="grid2 faces">
+    <figure><img src="img/g_portrait.jpg" alt="Portrait of Golubenko"><figcaption style="color:var(--gold)">GOLUBENKO</figcaption></figure>
+    <figure><img src="img/y_jacket.jpg" alt="Portrait of YAKTAK in a leather jacket"><figcaption style="color:var(--red)">YAKTAK</figcaption></figure>
+  </div>
+  <div class="task cols2" id="who"></div>
+</section>
+
+<style>
+.article{display:grid;grid-template-columns:1fr 300px;gap:30px;align-items:start}
+@media (max-width:820px){.article{grid-template-columns:1fr}.article aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.article p{margin:0 0 16px;max-width:64ch}
+.article .first::first-letter{font:900 3.2em/.8 var(--display);float:left;margin:6px 10px 0 0;color:var(--ultra-soft)}
+.article h3{margin-top:26px}
+.article h3 em{font-style:normal;color:var(--ultra-soft);font-weight:900}
+.article aside img{border-radius:16px;margin-bottom:12px;width:100%}
+.kw{background:none;border:0;border-bottom:2px solid var(--gold);padding:0 1px;color:var(--gold);font-weight:700;border-radius:3px}
+.kw:hover{background:rgba(243,221,154,.16)}
+.kw.hit{background:var(--ok);color:#07080d;border-color:var(--ok)}
+.kw.miss{background:var(--bad);color:#07080d}
+.finds{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:760px){.finds{grid-template-columns:1fr}}
+.find{text-align:left;background:rgba(7,8,13,.28);border:2px solid transparent;border-radius:12px;padding:11px 14px;color:#fff}
+.find.on{border-color:var(--gold);background:rgba(7,8,13,.55)}
+.find.done{background:rgba(61,220,151,.9);color:#07080d;cursor:default}
+.find.done b{font-weight:700}
+</style>
+<section id="reading">
+  <div class="sh"><span class="num">03</span><div><p class="tag">15 minutes</p><h2>📖 Read: two voices, one generation</h2></div></div>
+  <p class="lead">Read the article. The gold words are today's vocabulary. Try to understand them from the sentence first.</p>
+  <div class="article">
+    <div id="art">
+      <p class="first">If you opened TikTok in Ukraine in 2022, you probably heard them before you knew their names. Golubenko and YAKTAK were both born in 2005, both started their solo careers in 2022, and both write <button class="kw" data-k="sincere">sincere</button> songs about love in Ukrainian.</p>
+      <h3><em>01</em> Golubenko</h3>
+      <p>David Golubenko comes from Vinnytsia, and his <button class="kw" data-k="stage">stage name</button> is simply his surname. He went to music school as a child and later became interested in how music is actually made. Today he is a singer, a rapper, a sound producer and a sound engineer. He writes his songs at home, so his parents are always his first listeners. They have supported him from the very beginning. His career began in May 2022, when the track “Знову” <button class="kw" data-k="viral">went viral</button> on TikTok. In June 2023 he played his first solo concert in Lviv, and in 2024 he planned a tour of 30 concerts in about six weeks. Journalists often call him a romantic. His own goal is to get into every listener's playlist.</p>
+      <h3><em>02</em> YAKTAK</h3>
+      <p>Yaroslav Karpuk grew up in a musical family in Stara Vyzhivka, a small town in the Volyn region. He has taken singing lessons since childhood, and in 2019 he finished second on “Voice Kids”. He launched YAKTAK in February 2022 and quickly <button class="kw" data-k="gained">gained popularity</button>: by spring 2023 three of his songs were high in the streaming <button class="kw" data-k="charts">charts</button> at the same time. Forbes Ukraine wrote that he had <button class="kw" data-k="broke">broken into</button> the 2,000 most-streamed artists in the world. In 2024 he was a <button class="kw" data-k="finalist">finalist</button> in the national selection for Eurovision with the song “Lalala” and finished fourth. The viewers gave him more points than the jury did. His <button class="kw" data-k="trademark">trademark</button> is a guitar, which he brings to almost every performance.</p>
+      <h3><em>03</em> Together</h3>
+      <p>The two artists have <button class="kw" data-k="released">released</button> several songs together, including “Холодна весна”, “Не шукай” and “Танцюєш сама”. In September 2025 they came back with a new <button class="kw" data-k="collab">collaboration</button>, “Ультрамарин”. Golubenko says it happened <button class="kw" data-k="spont">spontaneously</button>. He already had a <button class="kw" data-k="demo">demo</button>, and when the two met in the studio he played the first version to Yaroslav, who liked it immediately. The <button class="kw" data-k="lyrics">lyrics</button> are about a look you cannot forget and about the mood of a city at night.</p>
+      <h3><em>04</em> Off stage</h3>
+      <p>Fame has not changed everything. Golubenko still writes his music at home, with his parents as his first audience. YAKTAK once visited Artem, an eight-year-old fan from Kherson, at a rehabilitation centre. The boy had lost his leg in an attack on the city, and meeting the singer was his dream. Both artists are only 21, so the longest part of their story has not been written yet.</p>
+    </div>
+    <aside>
+      <img src="img/g_chair.jpg" alt="Golubenko sitting in a director's chair">
+      <img src="img/y_mic.jpg" alt="YAKTAK singing into a microphone on stage">
+      <img src="img/y_stage.jpg" alt="A concert stage with the YAKTAK logo on a blue screen">
+      <img src="img/g_back.jpg" alt="Golubenko from behind wearing sunglasses">
+    </aside>
+  </div>
+
+  <h3><span class="t">Task A</span> Find the word in the text</h3>
+  <p class="lead">Tap a meaning on the blue screen. Then go back to the article and tap the <b>gold word</b> that matches it.</p>
+  <div class="screen"><div class="finds" id="finds"></div><p id="findRes" style="margin:14px 0 0;font-weight:700">0 of 10 found</p></div>
+
+  <h3><span class="t">Task B</span> True, false or not given?</h3>
+  <p class="lead">Choose an answer. For every false sentence, say the correct information aloud.</p>
+  <div class="task cols2" id="tf"></div>
+
+  <h3><span class="t">Task C</span> Talk about the text</h3>
+  <div class="task"><ol class="talk">
+    <li>Which fact surprised you most?</li>
+    <li>Whose story do you find more interesting? Why?</li>
+    <li>Both of them became famous at 16 or 17. What is good and what is hard about that?</li>
+    <li>Golubenko's parents are his first listeners. Who do you show your work to first?</li>
+    <li>Why do you think viewers and the jury gave YAKTAK different scores?</li>
+    <li>What would you ask each of them if you met them after a concert?</li>
+    <li>Is it easier to become famous in a big city or in a small town today?</li>
+    <li>What do you think they will be doing in ten years?</li>
+  </ol></div>
+</section>
+
+<style>
+.vocab{list-style:none;padding:0;margin:0;columns:2;column-gap:36px}
+@media (max-width:760px){.vocab{columns:1}}
+.vocab li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line)}
+.vocab li::before{content:"•";color:var(--ultra-soft);margin-right:10px;font-weight:900}
+.vocab i{font-style:normal;color:var(--gold)}
+.vocab.hide i{filter:blur(6px)}
+.pool{display:flex;flex-wrap:wrap;gap:8px;min-height:46px;margin-bottom:14px}
+.chip{background:var(--ultra);border:0;border-radius:999px;padding:7px 14px;font-weight:700;color:#fff;touch-action:manipulation}
+.chip.sel{outline:3px solid var(--gold);outline-offset:2px}
+.slot{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.slot:last-of-type{border-bottom:0}
+.drop{flex:0 0 220px;min-height:42px;border:2px dashed var(--line);border-radius:999px;display:flex;align-items:center;justify-content:center;padding:2px}
+.drop.over{border-color:var(--gold)}
+.slot.ok .drop{border:2px solid var(--ok)} .slot.bad .drop{border:2px solid var(--bad)}
+@media (max-width:640px){.slot{flex-direction:column;align-items:stretch}.drop{flex:none}}
+.gaps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.gaps{grid-template-columns:1fr}}
+.gap{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--ultra);border-radius:14px;padding:16px 16px 16px 58px;position:relative;line-height:2}
+.gap:nth-child(3n+2){border-left-color:var(--gold)}.gap:nth-child(3n){border-left-color:var(--red)}
+.gap .n{position:absolute;left:14px;top:20px;font-size:18px;font-weight:900;margin:0}
+select{background:var(--ultra);border:2px solid var(--ultra);border-radius:999px;padding:3px 10px;margin:0 4px;font-weight:700;color:#fff}
+select.ok{background:transparent;border-color:var(--ok);color:var(--ok)} select.bad{background:transparent;border-color:var(--bad);color:var(--bad)}
+option{background:#10121c;color:#fff}
+</style>
+<section id="words">
+  <div class="sh"><span class="num">04</span><div><p class="tag">10 minutes</p><h2>🧠 Words for talking about music</h2></div></div>
+  <p class="lead">Read the list. Hide the translations, test yourself, then do the tasks.</p>
+  <div class="task">
+  <ul class="vocab" id="vocab">
+    <li><b>a stage name</b> <i>сценічне ім'я, псевдонім</i></li>
+    <li><b>to go viral</b> <i>стати вірусним</i></li>
+    <li><b>to gain popularity</b> <i>здобути популярність</i></li>
+    <li><b>the charts</b> <i>чарти, хіт-парад</i></li>
+    <li><b>to break into (the top 10)</b> <i>пробитися, увірватися</i></li>
+    <li><b>a finalist</b> <i>фіналіст</i></li>
+    <li><b>a trademark</b> <i>візитівка, фірмова риса</i></li>
+    <li><b>to release (a song)</b> <i>випустити (пісню)</i></li>
+    <li><b>a collaboration / a collab</b> <i>спільна робота, колаборація</i></li>
+    <li><b>a demo</b> <i>демозапис, чернетка пісні</i></li>
+    <li><b>spontaneously</b> <i>спонтанно</i></li>
+    <li><b>lyrics</b> <i>текст пісні</i></li>
+    <li><b>sincere</b> <i>щирий</i></li>
+  </ul>
+  <div class="foot"><button class="btn ghost" id="toggleTr" type="button">Hide translations</button></div>
+  </div>
+
+  <h3><span class="t">Task A</span> Match the word and the meaning</h3>
+  <p class="lead">Drag a word to its meaning. On a phone, tap the word and then tap the empty space.</p>
+  <div class="task" id="match1"></div>
+
+  <h3><span class="t">Task B</span> Complete the sentences</h3>
+  <p class="lead">Choose the best word for each gap.</p>
+  <div class="gaps" id="gaps"></div>
+  <div class="foot"><button class="btn" id="gapCheck" type="button">Check</button><span class="result" id="gapRes"></span></div>
+
+  <h3><span class="t">Task C</span> Use the words about yourself</h3>
+  <p class="lead">Finish each sentence so it is true for you. Explain your answer.</p>
+  <div class="task"><ol class="talk">
+    <li>If I had a <b>stage name</b>, it would be …</li>
+    <li>The last video that <b>went viral</b> on my feed was …</li>
+    <li>A song whose <b>lyrics</b> I know by heart is …</li>
+    <li>The <b>collaboration</b> I would love to hear is … and …</li>
+    <li>An artist who <b>gained popularity</b> very quickly is …</li>
+    <li>My own <b>trademark</b> is …</li>
+    <li>The last thing I did <b>spontaneously</b> was …</li>
+    <li>A person I find really <b>sincere</b> is … because …</li>
+  </ol></div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0 0 0 34px;counter-reset:t;position:relative}
+.tl::before{content:"";position:absolute;left:13px;top:10px;bottom:10px;width:3px;background:linear-gradient(var(--gold),var(--ultra),var(--red));border-radius:3px}
+.tl li{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:var(--panel);position:relative}
+.tl li::before{counter-increment:t;content:counter(t);position:absolute;left:-34px;width:28px;height:28px;border-radius:50%;background:var(--ultra);display:grid;place-items:center;font:900 12px var(--display)}
+.tl li span{flex:1}
+.tl li.ok{border-color:var(--ok)} .tl li.ok::before{background:var(--ok);color:#07080d}
+.tl li.bad{border-color:var(--bad)} .tl li.bad::before{background:var(--bad);color:#07080d}
+.mv{background:var(--panel2);border:1px solid var(--line);border-radius:8px;width:38px;height:36px}
+.mv:hover{border-color:var(--gold);color:var(--gold)}
+</style>
+<section id="timeline">
+  <div class="sh"><span class="num">05</span><div><p class="tag">5 minutes</p><h2>🗓️ Put the story in order</h2></div></div>
+  <p class="lead">Move the events with the arrows, from the earliest to the latest. Look back at the article when you need to.</p>
+  <ol class="tl" id="tl"></ol>
+  <div class="foot"><button class="btn" id="tlCheck" type="button">Check</button><span class="result" id="tlRes"></span></div>
+</section>
+
+<style>
+.song{display:grid;grid-template-columns:280px 1fr;gap:24px;align-items:center}
+@media (max-width:760px){.song{grid-template-columns:1fr}}
+.song img{border-radius:14px;width:100%;transform:rotate(-2deg);box-shadow:0 20px 40px -10px rgba(0,0,30,.7)}
+.song h3{margin:0 0 8px;font-size:24px;font-weight:900}
+.song p{margin:0 0 14px}
+.song .btn{display:inline-block;text-decoration:none}
+.fact{border-left:4px solid var(--gold);padding:4px 0 4px 16px;color:var(--muted);margin:22px 0 0;max-width:64ch}
+.vibes{display:flex;flex-wrap:wrap;gap:8px}
+.vibe{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.vibe[aria-pressed="true"]{background:var(--ultra);border-color:var(--ultra);font-weight:700}
+.idi{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:760px){.idi{grid-template-columns:1fr}}
+.idi article{background:rgba(7,8,13,.34);border-radius:16px;padding:16px 16px 16px 20px;border-left:8px solid var(--c)}
+.idi h4{font-size:17px;font-weight:900;margin-bottom:4px}
+.idi p{margin:0}.idi .ex{font-style:italic;color:#dfe3ff;font-size:15px;margin-top:6px}
+.idi .uk{color:var(--gold)}
+</style>
+<section id="song">
+  <div class="sh"><span class="num">06</span><div><p class="tag">15 minutes</p><h2>🎧 The song: Ультрамарин</h2></div></div>
+  <p class="lead">Before you watch, look at the picture from the video. What kind of song do you expect? Fast or slow? Happy or sad?</p>
+  <div class="screen song">
+    <img src="img/thumb.jpg" alt="Video cover with the title Ультрамарин and both singers back to back">
+    <div>
+      <h3>Golubenko, YAKTAK · 2025</h3>
+      <p>Watch the music video once without stopping. Listen to the mood and look at the colours.</p>
+      <a class="btn dark" href="https://www.youtube.com/results?search_query=Golubenko+YAKTAK+%D0%A3%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B0%D1%80%D0%B8%D0%BD">Open the video on YouTube ↗</a>
+    </div>
+  </div>
+  <p class="fact">Word story: “ultramarine” comes from Latin and means “beyond the sea”. For centuries this deep blue paint was made from a stone called lapis lazuli, which travelled to Europe from Afghanistan and cost as much as gold.</p>
+
+  <h3><span class="t">Task A</span> Choose the vibe</h3>
+  <p class="lead">Choose exactly five words that describe the song and the video. Explain each choice.</p>
+  <div class="task"><div class="vibes" id="vibes"></div><p class="result" id="vibeRes" style="margin:14px 0 0">0 of 5 chosen</p></div>
+
+  <h3><span class="t">Task B</span> Talk about it</h3>
+  <div class="task"><ol class="talk">
+    <li>Was your prediction about the song right?</li>
+    <li>The artists say the song is about a look you cannot forget. Do you believe in that kind of moment?</li>
+    <li>Why do you think they chose ultramarine and not just “blue”?</li>
+    <li>Which colour would you choose for a song about your own life right now? Why?</li>
+    <li>Whose voice do you like more in this track? What is the difference between them?</li>
+    <li>Explain the main idea of the chorus in English in two sentences. Do not translate word for word.</li>
+    <li>Golubenko played an unfinished demo to a friend. Would you show someone your unfinished work?</li>
+    <li>Would you add this song to your playlist? Where would you listen to it?</li>
+  </ol></div>
+
+  <h3><span class="t">Learn</span> Eight colour idioms</h3>
+  <p class="lead">The song is named after a colour. English uses colours to talk about feelings too. Read the idioms aloud and say which ones exist in Ukrainian.</p>
+  <div class="screen"><div class="idi">
+    <article style="--c:#7fb2ff"><h4>out of the blue</h4><p>completely unexpectedly</p><p class="uk">зненацька, як грім серед ясного неба</p><p class="ex">The idea for the song came out of the blue.</p></article>
+    <article style="--c:#7fb2ff"><h4>to feel blue</h4><p>to feel sad</p><p class="uk">сумувати</p><p class="ex">I always feel blue on Sunday evenings.</p></article>
+    <article style="--c:#7fb2ff"><h4>once in a blue moon</h4><p>very rarely</p><p class="uk">дуже рідко, раз на сто років</p><p class="ex">She goes to concerts once in a blue moon.</p></article>
+    <article style="--c:#3ddc97"><h4>green with envy</h4><p>very jealous</p><p class="uk">позеленіти від заздрощів</p><p class="ex">My friends were green with envy when I got front-row tickets.</p></article>
+    <article style="--c:#ff5a4f"><h4>to see red</h4><p>to become very angry</p><p class="uk">розлютитися</p><p class="ex">He sees red when people talk during a concert.</p></article>
+    <article style="--c:#ffffff"><h4>a white lie</h4><p>a small lie you tell to be kind</p><p class="uk">невинна брехня</p><p class="ex">I told a white lie and said I loved her new song.</p></article>
+    <article style="--c:#aab0c4"><h4>a grey area</h4><p>a situation without clear rules</p><p class="uk">сіра зона</p><p class="ex">Using another artist's melody is a legal grey area.</p></article>
+    <article style="--c:#f3dd9a"><h4>a golden opportunity</h4><p>a perfect chance</p><p class="uk">золота нагода</p><p class="ex">The collab was a golden opportunity for the young singer.</p></article>
+  </div></div>
+
+  <h3><span class="t">Task C</span> Match the idiom and the meaning</h3>
+  <p class="lead">Do not look at the blue screen. Drag each idiom to its meaning.</p>
+  <div class="task" id="match2"></div>
+
+  <h3><span class="t">Task D</span> Which idiom fits?</h3>
+  <div class="task cols2" id="idioms"></div>
+
+  <h3><span class="t">Task E</span> Make it personal</h3>
+  <div class="task"><ol class="talk">
+    <li>Tell me about something that happened to you out of the blue.</li>
+    <li>What do you do when you feel blue?</li>
+    <li>What do you do only once in a blue moon?</li>
+    <li>When were you last green with envy?</li>
+    <li>What makes you see red?</li>
+    <li>Is a white lie ever OK? Give an example.</li>
+    <li>Name one grey area in school, work or social media.</li>
+    <li>What golden opportunity are you waiting for?</li>
+  </ol></div>
+</section>
+
+<style>
+.tcard{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:18px;padding:22px}
+.tcard.pp{border-top-color:var(--ultra)}
+.tcard h4{font-size:21px;font-weight:900;margin:0 0 4px}
+.tcard .form{font-weight:700;color:var(--gold);margin:0 0 12px}
+.tcard.pp .form{color:var(--ultra-soft)}
+.tcard ul{margin:0 0 12px;padding-left:20px}.tcard li{padding:5px 0}
+.tcard li em{display:block;font-style:normal;color:var(--muted);font-size:15px}
+.tcard li em u,.ex u{text-decoration:none;color:var(--text);font-weight:700}
+.tcard p:last-child{margin-bottom:0}
+.forms{width:100%;border-collapse:collapse;margin:0 0 12px;font-size:15px}
+.forms td{padding:6px 8px;border-bottom:1px solid var(--line)}
+.forms td:first-child{color:var(--muted);width:34px;font-family:var(--display);font-weight:700}
+.mk{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:18px;overflow:hidden;margin-top:14px}
+@media (max-width:640px){.mk{grid-template-columns:1fr}}
+.mk>div{padding:20px}
+.mk .a{background:var(--gold);color:#07080d}.mk .b{background:var(--ultra)}
+.mk h4{font-size:15px;font-weight:900;margin-bottom:10px;letter-spacing:.04em;text-transform:uppercase}
+.mk ul{list-style:none;margin:0;padding:0;columns:2}.mk li{padding:3px 0;font-weight:500;break-inside:avoid}
+.mk p{margin:10px 0 0;font-size:14px}
+.sp4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media (max-width:760px){.sp4{grid-template-columns:1fr 1fr}}
+.sp4 div{background:var(--panel2);border-radius:12px;padding:12px}
+.sp4 b{display:block;font:900 13px var(--display);color:var(--gold);margin-bottom:4px}
+.sp4 span{color:var(--muted);font-size:14px;display:block}
+.reg{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.reg span{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:15px}
+.irr{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px;font-variant-numeric:tabular-nums}
+@media (max-width:760px){.irr{grid-template-columns:1fr}}
+.irr>div>div{display:grid;grid-template-columns:1fr 1fr 1fr;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.irr>div>div span:nth-child(2){color:var(--gold)}.irr>div>div span:nth-child(3){color:var(--ultra-soft);font-weight:700}
+.irr .hd span{font:700 11px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.traps{counter-reset:tr;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+@media (max-width:760px){.traps{grid-template-columns:1fr}}
+.trap{background:var(--panel2);border-radius:14px;padding:16px 16px 16px 54px;position:relative}
+.trap::before{counter-increment:tr;content:counter(tr);position:absolute;left:16px;top:14px;font:900 22px var(--display);color:var(--red)}
+.trap p{margin:0}.x{color:var(--bad)}.v{color:var(--ok)}
+.test p{margin:0 0 6px;font-weight:500}.test p:last-child{margin:0}
+.speed{text-align:center}
+.speed .word{font:900 clamp(26px,6vw,46px) var(--display);margin:18px 0;min-height:1.3em}
+.speed .word.ok{color:var(--ok)}.speed .word.bad{color:#ffd0d0}
+.speed .two{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.speed .two .btn{min-width:200px}
+.bar{height:6px;background:rgba(7,8,13,.4);border-radius:3px;overflow:hidden;margin-top:18px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+.bld{padding:14px 0;border-bottom:1px solid var(--line)}.bld:last-child{border-bottom:0}
+.bld .line{min-height:46px;border-bottom:2px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px;padding:4px 0;margin-bottom:8px;align-items:center}
+.bld.ok .line{border-bottom:2px solid var(--ok)}.bld.bad .line{border-bottom:2px solid var(--bad)}
+.bld .bank{display:flex;flex-wrap:wrap;gap:6px}
+.wd{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:5px 11px}
+.line .wd{background:var(--ultra);border-color:var(--ultra)}
+.ever{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:760px){.ever{grid-template-columns:1fr}}
+.ever>div{background:rgba(7,8,13,.3);border-radius:14px;padding:16px}
+.ever h4{font-size:14px;font-weight:900;margin-bottom:8px;color:var(--gold);text-transform:uppercase;letter-spacing:.06em}
+.ever p{margin:0 0 6px}
+.lie{display:grid;gap:8px}
+.lie button{text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.lie button.ok{border-color:var(--ok);color:var(--ok)}.lie button.bad{border-color:var(--bad);color:var(--bad)}
+.starters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.starters span{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.starters span.hot{background:var(--gold);color:#07080d;border-color:var(--gold);font-weight:700}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:8px}
+.strip img{border-radius:18px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top}
+</style>
+<section id="tenses">
+  <div class="sh"><span class="num">07</span><div><p class="tag">25 minutes</p><h2>⚙️ Past Simple or Present Perfect?</h2></div></div>
+  <p class="lead">Both tenses talk about the past. The difference is what you care about: the moment it happened, or the connection with now.</p>
+  <div class="strip"><img src="img/g_stand.jpg" alt="Golubenko standing against a black background"><img src="img/y_red.jpg" alt="YAKTAK in red light"><img src="img/g_chair.jpg" alt="Golubenko sitting in a director's chair"></div>
+
+  <h3><span class="t">Rule 1</span> Form and use</h3>
+  <div class="grid2">
+    <div class="tcard">
+      <h4>Past Simple</h4>
+      <p class="form">verb + -ed, or the 2nd form</p>
+      <table class="forms">
+        <tr><td>+</td><td>He <b>played</b> in Lviv. · She <b>went</b> home.</td></tr>
+        <tr><td>−</td><td>He <b>didn't play</b> in Lviv. · She <b>didn't go</b> home.</td></tr>
+        <tr><td>?</td><td><b>Did</b> he <b>play</b> in Lviv? · Where <b>did</b> she <b>go</b>?</td></tr>
+      </table>
+      <ul>
+        <li>A finished action at a finished time. We know or ask when.<em>He <u>finished</u> second on “Voice Kids” <u>in 2019</u>.</em></li>
+        <li>A chain of actions in a story.<em>He <u>opened</u> the laptop, <u>played</u> the demo and <u>waited</u>.</em></li>
+        <li>Details after the news.<em>“Where <u>did</u> they <u>record</u> it?” “They <u>recorded</u> it in Kyiv.”</em></li>
+        <li>Questions with When and What time.<em><u>When did</u> the song <u>come out</u>?</em></li>
+      </ul>
+      <p class="uk">Дія завершена, і ми знаємо або питаємо, коли саме це було. Після did і didn't дієслово повертається в першу форму.</p>
+    </div>
+    <div class="tcard pp">
+      <h4>Present Perfect</h4>
+      <p class="form">have / has + the 3rd form</p>
+      <table class="forms">
+        <tr><td>+</td><td>I <b>have seen</b> it. · He <b>has released</b> a song.</td></tr>
+        <tr><td>−</td><td>I <b>haven't seen</b> it. · He <b>hasn't released</b> it.</td></tr>
+        <tr><td>?</td><td><b>Have</b> you <b>seen</b> it? · <b>Has</b> he <b>released</b> it?</td></tr>
+      </table>
+      <ul>
+        <li>Life experience. The exact time is not important.<em>I <u>have seen</u> YAKTAK live twice.</em></li>
+        <li>A period that is not finished yet.<em>They <u>have released</u> two tracks <u>this year</u>.</em></li>
+        <li>It started in the past and is still true.<em>They <u>have known</u> each other <u>for</u> years.</em></li>
+        <li>News or a result you can see now.<em>Look! They <u>have</u> just <u>posted</u> a new video.</em></li>
+      </ul>
+      <p class="uk">Важливий результат або досвід зараз, а не точний час. He, she, it → has. Скорочення: I've, he's, haven't, hasn't.</p>
+    </div>
+  </div>
+
+  <h3><span class="t">Rule 2</span> Time words in two columns</h3>
+  <div class="mk">
+    <div class="a"><h4>Past Simple · finished time</h4><ul><li>yesterday</li><li>last night</li><li>last week</li><li>last year</li><li>in 2019</li><li>in May</li><li>on Friday</li><li>at 8 p.m.</li><li>two days ago</li><li>a year ago</li><li>when I was a child</li><li>the other day</li><li>then</li><li>When…?</li></ul><p>“Ago” always looks back from now: two years <b>ago</b>.</p></div>
+    <div class="b"><h4>Present Perfect · time up to now</h4><ul><li>ever</li><li>never</li><li>just</li><li>already</li><li>yet</li><li>so far</li><li>recently</li><li>lately</li><li>since 2022</li><li>for two years</li><li>this week</li><li>this year</li><li>today</li><li>How long…?</li></ul><p><b>just, already, ever, never</b> go between have and the verb. <b>Yet</b> goes at the end.</p></div>
+  </div>
+
+  <h3><span class="t">Rule 3</span> Regular verbs: how to add -ed</h3>
+  <p class="lead">For regular verbs the 2nd and the 3rd forms are the same: play, played, played.</p>
+  <div class="sp4">
+    <div><b>+ ed</b>play → played<span>most verbs</span></div>
+    <div><b>+ d</b>release → released<span>the verb ends in -e</span></div>
+    <div><b>y → ied</b>study → studied<span>consonant + y. But: play → played</span></div>
+    <div><b>double letter</b>stop → stopped<span>short verb, vowel + consonant: plan → planned</span></div>
+  </div>
+  <div class="reg"><span>listen → listened</span><span>watch → watched</span><span>record → recorded</span><span>perform → performed</span><span>start → started</span><span>finish → finished</span><span>dance → danced</span><span>love → loved</span><span>like → liked</span><span>try → tried</span><span>cry → cried</span><span>plan → planned</span><span>visit → visited</span><span>launch → launched</span><span>post → posted</span><span>call → called</span></div>
+
+  <h3><span class="t">Rule 4</span> Irregular verbs you need today</h3>
+  <p class="lead">Gold is the 2nd form for the Past Simple. Blue is the 3rd form for the Present Perfect.</p>
+  <div class="task"><div class="irr" id="irr"></div></div>
+
+  <h3><span class="t">Rule 5</span> Four traps</h3>
+  <div class="traps">
+    <div class="trap"><p><b>A finished time kills the Present Perfect.</b><br><span class="x">✗ They have released it in 2025.</span><br><span class="v">✓ They released it in 2025.</span></p></div>
+    <div class="trap"><p><b>News first, details after.</b><br>“They<b>'ve released</b> a new song!” “When <b>did</b> it <b>come</b> out?” “It <b>came</b> out on Thursday.”</p></div>
+    <div class="trap"><p><b>For + a period, since + a starting point.</b><br>I have known this song <b>for</b> a year.<br>I have known this song <b>since</b> September.</p></div>
+    <div class="trap"><p><b>“Since” needs the Present Perfect.</b><br><span class="x">✗ I am a fan since 2023.</span><br><span class="v">✓ I have been a fan since 2023.</span></p></div>
+  </div>
+  <div class="screen test">
+    <p>Quick test before you choose a tense:</p>
+    <p>Can you answer “When exactly?” → Past Simple.</p>
+    <p>Is it your whole life, still true, or still this week? → Present Perfect.</p>
+  </div>
+
+  <h3><span class="t">Task A</span> Speed round</h3>
+  <p class="lead">A time expression appears. Decide as fast as you can which tense it usually goes with.</p>
+  <div class="screen speed"><p id="spN" style="margin:0;font-weight:700">1 of 14</p><div class="word" id="spW" aria-live="polite"></div>
+    <div class="two"><button class="btn gold" id="spPS" type="button">Past Simple</button><button class="btn dark" id="spPP" type="button">Present Perfect</button></div>
+    <div class="bar"><i id="spBar"></i></div></div>
+
+  <h3><span class="t">Task B</span> Choose the correct form</h3>
+  <p class="lead">Seventeen sentences. Find the time word first, then choose.</p>
+  <div class="task cols2" id="g1"></div>
+
+  <h3><span class="t">Task C</span> Fan comments</h3>
+  <p class="lead">Fans wrote these comments under the video. Is the grammar correct or wrong? Correct the wrong ones aloud before you look at the answer.</p>
+  <div class="task cols2" id="g3"></div>
+
+  <h3><span class="t">Task D</span> Build the sentence</h3>
+  <p class="lead">Tap the words in the correct order. Tap a word in your sentence to take it back.</p>
+  <div class="task" id="build"></div>
+  <div class="foot"><button class="btn" id="bldCheck" type="button">Check</button><span class="result" id="bldRes"></span></div>
+
+  <h3><span class="t">Rule 6</span> Have you ever…?</h3>
+  <div class="screen"><div class="ever">
+    <div><h4>What it means</h4><p><b>Ever</b> means “at any time in your life”. You ask about experience, so you do not care when it happened.</p><p><b>Have</b> + you + <b>ever</b> + 3rd form?</p><p>Have you ever <b>been</b> to a big concert?</p><p class="uk">Ти коли-небудь…? Питаємо про досвід за все життя.</p></div>
+    <div><h4>How to answer</h4><p>Yes, I <b>have</b>. · No, I <b>haven't</b>. · No, <b>never</b>.</p><p>After “yes”, the story moves to the Past Simple:</p><p>“Yes, I have. I <b>saw</b> YAKTAK in Lviv last spring. It <b>was</b> amazing.”</p><p class="uk">Після «так» розповідаємо деталі в Past Simple: коли, де, що сталося.</p></div>
+  </div></div>
+
+  <h3><span class="t">Task E</span> Have you ever…? Tell me more</h3>
+  <p class="lead">Ask the question in the Present Perfect. If the answer is yes, ask three more questions in the Past Simple: When? Where? What happened?</p>
+  <div class="task"><ol class="talk">
+    <li>Have you ever (meet) a famous person?</li>
+    <li>Have you ever (cry) because of a song?</li>
+    <li>Have you ever (sing) in front of other people?</li>
+    <li>Have you ever (buy) a ticket and then (miss) the concert?</li>
+    <li>Have you ever (write) a poem or a song?</li>
+    <li>Have you ever (go) viral, or (know) someone who did?</li>
+    <li>Have you ever (change) your opinion about an artist?</li>
+    <li>Have you ever (do) something spontaneous that you still remember?</li>
+  </ol></div>
+
+  <h3><span class="t">Task F</span> Two truths and a lie</h3>
+  <p class="lead">First, find the lie about the artists. All three sentences are in the Present Perfect, but only two are true.</p>
+  <div class="grid2" id="lies"></div>
+  <p class="lead" style="margin-top:22px">Now it is your turn. Press the button and get three ideas. Make two true sentences and one lie about yourself. Your partner asks questions in the Past Simple and finds the lie.</p>
+  <div class="task"><button class="btn" id="stBtn" type="button">🎲 Give me three ideas</button><div class="starters" id="starters"></div></div>
+</section>
+
+<style>
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:860px){.cmp{grid-template-columns:1fr}}
+.cmp article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;border-top:5px solid var(--ultra)}
+.cmp article:nth-child(3n+2){border-top-color:var(--gold)}.cmp article:nth-child(3n){border-top-color:var(--red)}
+.cmp h4{font-size:19px;font-weight:900;margin-bottom:2px}
+.cmp .how{color:var(--ultra-soft);font-weight:700;font-size:15px;margin:0 0 8px}
+.cmp p{margin:0 0 6px}.cmp .ex{color:var(--muted);font-size:15px}
+.versus{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-bottom:8px}
+.versus figure{margin:0;border-radius:22px;height:340px;display:flex;align-items:flex-end;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(160deg,#fff3c4,var(--gold))}
+.versus figure+span+figure{background:linear-gradient(160deg,#ff8a7a,var(--red))}
+.versus img{max-height:300px;max-width:92%;width:auto}
+.versus figcaption{position:absolute;top:14px;left:14px;font:900 12px var(--display);letter-spacing:.1em;background:#07080d;color:#fff;padding:7px 12px;border-radius:6px}
+@media (max-width:640px){.versus figure{height:220px}.versus img{max-height:190px}}
+.versus span{font:900 34px var(--display);color:var(--gold)}
+</style>
+<section id="comparing">
+  <div class="sh"><span class="num">08</span><div><p class="tag">12 minutes</p><h2>⚖️ Comparing two people</h2></div></div>
+  <p class="lead">You have two singers, so you need words for two. Read the cards, then practise.</p>
+  <div class="versus"><figure><img src="img/cut_g.webp" alt="Golubenko in a black leather jacket"><figcaption>GOLUBENKO</figcaption></figure><span>VS</span><figure><img src="img/cut_y.webp" alt="YAKTAK in a black suit"><figcaption>YAKTAK</figcaption></figure></div>
+  <div class="cmp">
+    <article><h4>both</h4><p class="how">= one AND the other · plural verb</p><p class="ex"><u>Both</u> singers <u>are</u> 21.<br><u>Both of them</u> sing in Ukrainian.<br><u>Both</u> Golubenko <u>and</u> YAKTAK write about love.<br>They <u>both</u> started in 2022.</p><p class="uk">обидва, і той, і той</p></article>
+    <article><h4>neither</h4><p class="how">= not one and not the other · positive verb</p><p class="ex"><u>Neither of them</u> is from Kyiv.<br><u>Neither</u> singer is over 25.<br><u>Neither</u> Golubenko <u>nor</u> YAKTAK is 30 yet.</p><p><span class="x">✗ Neither of them isn't…</span> One negative is enough.</p><p class="uk">жоден із двох, ні той, ні той</p></article>
+    <article><h4>either</h4><p class="how">= one or the other, no difference · singular noun</p><p class="ex">Start with <u>either</u> artist.<br>You can listen to <u>either of them</u>.<br><u>Either</u> Golubenko <u>or</u> YAKTAK will open the show.</p><p class="uk">будь-який із двох, або той, або той</p></article>
+    <article><h4>whereas / while</h4><p class="how">contrast · joins two full sentences · comma before it</p><p class="ex">Golubenko is blond, <u>whereas</u> YAKTAK has dark hair.<br>YAKTAK grew up in a small town, <u>while</u> Golubenko is from a city.</p><p class="uk">тоді як, а от</p></article>
+    <article><h4>unlike</h4><p class="how">contrast · unlike + a person or thing, then a comma</p><p class="ex"><u>Unlike</u> Golubenko, YAKTAK was on a TV show.<br><u>Unlike</u> his friend, he always carries a guitar.</p><p><span class="x">✗ Unlike Golubenko is blond, …</span> No verb after “unlike”.</p><p class="uk">на відміну від</p></article>
+    <article><h4>similar · in common · as … as</h4><p class="how">for things that are alike</p><p class="ex">Their styles are <u>similar</u>.<br>His voice is <u>similar to</u> his friend's.<br>They have a lot <u>in common</u>.<br>He is <u>as</u> popular <u>as</u> YAKTAK.</p><p class="uk">схожий · мати спільне · такий самий, як</p></article>
+  </div>
+
+  <h3><span class="t">Task A</span> Choose the correct word</h3>
+  <div class="task cols2" id="g2"></div>
+
+  <h3><span class="t">Task B</span> Your turn</h3>
+  <p class="lead">Say eight sentences. Compare the two singers, and then compare yourself with a friend or with your teacher.</p>
+  <div class="task"><ol class="talk">
+    <li>Both of them …</li><li>Neither of them …</li><li>Golubenko …, whereas YAKTAK …</li><li>Unlike YAKTAK, Golubenko …</li>
+    <li>My friend and I both …</li><li>Neither of us has ever …</li><li>I …, whereas my friend …</li><li>We have … in common.</li>
+  </ol></div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+@media (max-width:760px){.gal{grid-template-columns:repeat(4,1fr)}}
+.gal button{padding:0;border:3px solid transparent;border-radius:12px;overflow:hidden;background:none;position:relative}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;opacity:.55;transition:opacity .2s}
+.gal button:hover img,.gal button.on img{opacity:1}
+.gal button.on{border-color:var(--gold)}
+.spot{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:center}
+@media (max-width:760px){.spot{grid-template-columns:1fr}}
+.spot img{border-radius:16px;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.spot h4{font-size:22px;font-weight:900;margin-bottom:10px}
+.spot .use{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.spot .use span{background:#07080d;color:var(--gold);border-radius:8px;padding:6px 12px;font-weight:700}
+.draw{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:stretch}
+@media (max-width:760px){.draw{grid-template-columns:1fr}}
+.draw img{border-radius:16px;width:100%;height:100%;max-height:320px;object-fit:cover;object-position:top}
+.card{display:flex;flex-direction:column;gap:14px;justify-content:space-between;margin:0}
+.card p{margin:0;font-size:22px;font-weight:500}
+.card small{font:700 12px var(--display);letter-spacing:.1em;color:#dfe3ff}
+.card .btn{align-self:flex-start}
+.duel{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin-top:10px}
+.duel button{border:0;border-radius:18px;padding:34px 14px;font:900 clamp(16px,3vw,24px) var(--display);background:var(--gold);color:#07080d;transition:transform .15s}
+.duel button:last-child{background:var(--red)}
+.duel button:hover{transform:scale(1.03) rotate(-1deg)}
+.duel span{align-self:center;font:900 18px var(--display);color:var(--muted)}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.picks span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 13px}
+.ag{display:grid;grid-template-columns:1fr auto;gap:10px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ag:last-of-type{border-bottom:0}
+@media (max-width:640px){.ag{grid-template-columns:1fr}}
+.ag .opt[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#07080d;font-weight:700}
+.ag .opt.no[aria-pressed="true"]{background:var(--red);border-color:var(--red)}
+</style>
+<section id="speaking">
+  <div class="sh"><span class="num">09</span><div><p class="tag">15 minutes</p><h2>🎤 Speak up</h2></div></div>
+
+  <h3><span class="t">Task A</span> The photo shoot</h3>
+  <p class="lead">Press the button. You get a random photo and three phrases. Describe the photo for one minute and use all three phrases. You can also tap a photo to choose it yourself.</p>
+  <div class="gal" id="gal"></div>
+  <div class="screen spot" style="margin-top:14px">
+    <img id="spotImg" src="img/g_moto.jpg" alt="The photo to describe">
+    <div><h4 id="spotT">Photo 1</h4><p style="margin:0">Use these phrases:</p><div class="use" id="spotUse"></div>
+      <p style="margin:0 0 16px">Then answer: what happened five minutes before this photo? What has just happened?</p>
+      <button class="btn dark" id="spotBtn" type="button">🎲 Random photo</button></div>
+  </div>
+
+  <h3><span class="t">Task B</span> The interview</h3>
+  <p class="lead">One of you is a music journalist, the other is Golubenko or YAKTAK. Take a card, ask the question, and answer in character with details. Change roles after six cards.</p>
+  <div class="draw">
+    <img src="img/y_micbw.jpg" alt="YAKTAK smiling with a microphone on stage">
+    <div class="screen card"><small id="cardN">CARD 1 OF 12</small><p id="cardQ" aria-live="polite"></p><div class="foot" style="margin:0"><button class="btn dark" id="cardNext" type="button">Next card →</button><button class="btn dark" id="cardRnd" type="button">🎲 Random</button></div></div>
+  </div>
+
+  <h3><span class="t">Task C</span> This or that</h3>
+  <p class="lead">One pair at a time. Choose fast, then defend your choice for 20 seconds before you go on.</p>
+  <div class="task"><p class="result" id="duelN" style="margin:0">Round 1 of 12</p>
+    <div class="duel" id="duel"><button type="button" id="dA"></button><span>OR</span><button type="button" id="dB"></button></div>
+    <p id="duelEnd" style="display:none;margin:14px 0 0;font-weight:700">That is your music profile. Choose three of your picks and explain them in detail.</p>
+    <div class="picks" id="picks" aria-live="polite"></div>
+    <div class="foot"><button class="btn ghost" id="duelReset" type="button">Start again</button></div></div>
+
+  <h3><span class="t">Task D</span> Agree or disagree?</h3>
+  <p class="lead">Vote on every statement and give one reason. Then compare your votes with your partner's.</p>
+  <div class="task"><div id="agree"></div><p class="result" id="agRes" style="margin:14px 0 0">You have voted on 0 of 10.</p></div>
+</section>
+
+<style>
+.hwhead{display:grid;grid-template-columns:1fr 260px;gap:22px;align-items:end}
+@media (max-width:760px){.hwhead{grid-template-columns:1fr}.hwhead img{display:none}}
+.hwhead img{border-radius:18px;height:220px;width:100%;object-fit:cover;object-position:top}
+.typed{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+@media (max-width:760px){.typed{grid-template-columns:1fr}}
+.ty{padding:10px 0;border-bottom:1px solid var(--line);line-height:2.1}
+.ty input{width:170px;background:var(--panel2);border:0;border-bottom:2px solid var(--ultra);border-radius:6px 6px 0 0;padding:2px 8px;margin:0 4px}
+.ty input.ok{border-color:var(--ok);color:var(--ok)}.ty input.bad{border-color:var(--bad);color:var(--bad)}
+.ty small{display:none;color:var(--ok)}.ty.show small{display:block}
+textarea{width:100%;min-height:150px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px;resize:vertical}
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.plan{grid-template-columns:1fr}}
+.plan label{display:block;font-weight:700;margin-bottom:4px}
+.plan textarea{min-height:76px}
+.checks label{display:flex;gap:10px;padding:5px 0;align-items:flex-start}
+.checks input{margin-top:6px;accent-color:var(--ultra)}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:60px}
+</style>
+<section id="homework">
+  <div class="hwhead"><div><div class="sh"><span class="num">10</span><div><p class="tag">After the lesson</p><h2>✍️ Homework</h2></div></div>
+  <p class="lead" style="margin:0">Six tasks: two for grammar, one for idioms, one to speak, two to write. Do them in any order.</p></div>
+  <img src="img/y_door.jpg" alt="YAKTAK sitting on a step by an old door"></div>
+
+  <h3><span class="t">1 · Grammar</span> Type the verb in the correct tense</h3>
+  <p class="lead">Past Simple or Present Perfect? Type the full form, for example “have never seen”.</p>
+  <div class="task"><div class="typed" id="typed"></div>
+    <div class="foot"><button class="btn" id="tyCheck" type="button">Check</button><button class="btn ghost" id="tyShow" type="button">Show answers</button><span class="result" id="tyRes"></span></div></div>
+
+  <h3><span class="t">2 · Grammar</span> Both, neither, either, whereas, unlike</h3>
+  <div class="task cols2" id="hw2"></div>
+
+  <h3><span class="t">3 · Idioms</span> Which colour idiom is it?</h3>
+  <div class="task cols2" id="hw3"></div>
+
+  <h3><span class="t">4 · Speaking</span> My favourite song of theirs</h3>
+  <p class="lead">Choose your favourite song by Golubenko or YAKTAK. Make notes in the boxes, then record a voice message of one to two minutes for your teacher. Speak from your notes and do not read a full text.</p>
+  <div class="task"><div class="plan">
+    <div><label for="p1">The song and the artist</label><textarea id="p1" placeholder="My favourite song is…"></textarea></div>
+    <div><label for="p2">When and where I first heard it (Past Simple)</label><textarea id="p2" placeholder="I first heard it when…"></textarea></div>
+    <div><label for="p3">What it is about, in my own words</label><textarea id="p3" placeholder="The lyrics are about…"></textarea></div>
+    <div><label for="p4">The mood: three adjectives and why</label><textarea id="p4" placeholder="It sounds…"></textarea></div>
+    <div><label for="p5">How many times I have listened to it (Present Perfect)</label><textarea id="p5" placeholder="I have listened to it…"></textarea></div>
+    <div><label for="p6">Who I would recommend it to</label><textarea id="p6" placeholder="I would recommend it to…"></textarea></div>
+  </div></div>
+
+  <h3><span class="t">5 · Writing</span> A review for a music blog</h3>
+  <p class="lead">Write 120–150 words: “Why you should listen to Golubenko and YAKTAK” or “Why they are not for me”.</p>
+  <div class="task">
+    <label for="review" class="n">Your review</label>
+    <textarea id="review" style="min-height:200px;margin-top:8px" placeholder="I first heard their music when…"></textarea>
+    <div class="foot"><span class="result" id="wc" style="margin-left:0">0 words</span><button class="btn ghost" id="copy" type="button">Copy my text</button></div>
+    <div class="checks" style="margin-top:12px">
+      <label><input type="checkbox" id="c1"> I used six new words from the list.</label>
+      <label><input type="checkbox" id="c2"> I used the Present Perfect twice and the Past Simple twice.</label>
+      <label><input type="checkbox" id="c3"> I compared the two artists with both, neither, whereas or unlike.</label>
+      <label><input type="checkbox" id="c4"> I used one colour idiom.</label>
+      <label><input type="checkbox" id="c5"> I read my text aloud and corrected it.</label>
+    </div>
+  </div>
+
+  <h3><span class="t">6 · Writing</span> Colour diary</h3>
+  <div class="task"><p style="margin:0">Write eight sentences about your week, one for each colour idiom. Use the Past Simple for finished moments and the Present Perfect for this week so far.</p>
+    <label for="diary" class="n" style="display:block;margin-top:12px">Your eight sentences</label>
+    <textarea id="diary" style="margin-top:8px" placeholder="1. On Monday my friend called me out of the blue…"></textarea></div>
+</section>
+</main>
+<footer><div class="wrap">Facts in this lesson come from Ukrainian media interviews and press releases published between 2023 and 2025.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s), el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pad=i=>String(i+1).padStart(2,'0'), rnd=n=>Math.floor(Math.random()*n);
+let score=0,total=0;const won=new Set();
+const addTotal=n=>{total+=n;$('#total').textContent=total};
+const win=k=>{if(!won.has(k)){won.add(k);score++;$('#score').textContent=score}};
+
+/* warm-up */
+const warm=["What was the last song you listened to today? Why that one?","Do you listen to more Ukrainian or more foreign music? Has that changed in the last few years?","Describe the best concert you have ever been to, or the one you dream of.","Which song is stuck in your head at the moment?","How do you usually find new music: TikTok, friends, playlists, radio?","Is there a song that always changes your mood? How?","What do you know about Golubenko and YAKTAK already? Tell me three things or make three guesses.","If you could spend one day with any musician, who would it be and what would you do?","What music did you love at 12 that you are a little embarrassed about now?","Which song would be the soundtrack of your life this month?","Do you listen to the lyrics or mostly to the melody?","Have you ever learned a song by heart? Which one?","What music do your parents listen to? Do you like any of it?","Which is better: one favourite artist for years, or a new favourite every month?","Which Ukrainian artist would you show to a foreign friend first?","Can you work or study with music on? What kind?"];
+const ask=(i,b)=>{$('#qbox').innerHTML=`<b>${i+1}</b><span>${warm[i]}</span>`;b.classList.add('used')};
+warm.forEach((q,i)=>{const b=el('button','tile',i+1);b.type='button';b.onclick=()=>ask(i,b);$('#tiles').append(b)});
+$('#warmRnd').onclick=()=>{const left=[...document.querySelectorAll('.tile:not(.used)')];if(!left.length)return;const b=left[rnd(left.length)];ask(+b.textContent-1,b)};
+
+/* multiple choice */
+function mcq(id,items){const box=$('#'+id);addTotal(items.length);
+  items.forEach((it,i)=>{const q=el('div','q');q.append(el('p','',`<span class="n">${pad(i)}</span>${it.q}`));
+    const o=el('div','opts');it.o.forEach((t,k)=>{const b=el('button','opt',t);b.type='button';b.onclick=()=>{if(q.classList.contains('done'))return;q.classList.add('done');
+      if(k===it.a){b.classList.add('ok');win(id+i)}else{b.classList.add('bad');o.children[it.a].classList.add('ok')}};o.append(b)});
+    q.append(o);if(it.n)q.append(el('p','note',it.n));box.append(q)})}
+const W=['Golubenko','YAKTAK','Both'];
+mcq('who',[
+ {q:'He comes from Vinnytsia.',o:W,a:0},{q:'He took part in “Voice Kids” as a teenager.',o:W,a:1},
+ {q:'He also works as a sound producer and a sound engineer.',o:W,a:0},{q:'He competed in the national selection for Eurovision.',o:W,a:1},
+ {q:'He was born in 2005.',o:W,a:2},{q:'He grew up in a small town in the Volyn region.',o:W,a:1},
+ {q:'A track called “Знову” made him famous on TikTok.',o:W,a:0},{q:'A guitar is part of his image on stage.',o:W,a:1},
+ {q:'He started his solo career in 2022.',o:W,a:2},{q:'He planned 30 concerts in about six weeks.',o:W,a:0}]);
+const T=['True','False','Not given'];
+mcq('tf',[
+ {q:'The two artists were born in the same year.',o:T,a:0},
+ {q:'Golubenko learned to play the guitar at music school.',o:T,a:2,n:'The article says he went to music school, but it does not name an instrument.'},
+ {q:'Golubenko\'s parents hear his new songs before anyone else.',o:T,a:0},
+ {q:'Golubenko played his first Lviv concert before “Знову” went viral.',o:T,a:1,n:'“Знову” went viral in 2022. The Lviv concert was in June 2023.'},
+ {q:'YAKTAK won “Voice Kids” in 2019.',o:T,a:1,n:'He finished second.'},
+ {q:'In the Eurovision selection, viewers gave YAKTAK a higher score than the jury.',o:T,a:0},
+ {q:'“Ультрамарин” was the first song the two artists made together.',o:T,a:1,n:'They had already released several songs together.'},
+ {q:'The video for “Ультрамарин” was filmed in Kyiv.',o:T,a:2,n:'The article does not say where it was filmed.'},
+ {q:'Golubenko had a demo of “Ультрамарин” before he showed it to YAKTAK.',o:T,a:0},
+ {q:'Golubenko now records all his music in a professional studio.',o:T,a:1,n:'He still writes his music at home.'},
+ {q:'YAKTAK visited a young fan who was recovering from an injury.',o:T,a:0}]);
+
+/* find the word in the text */
+const finds=shuffle([['viral','spread very quickly on the internet'],['gained','became more and more popular'],['charts','lists of the most popular songs'],['broke','managed to enter a group that is hard to enter'],['finalist','a person who reaches the last stage of a competition'],['trademark','the thing everybody connects with him'],['spont','without any plan'],['lyrics','the words of a song'],['sincere','honest and real'],['stage','the name an artist performs under']]);
+addTotal(finds.length);let fOn=null,fN=0;
+finds.forEach(([k,d])=>{const b=el('button','find',d);b.type='button';b.dataset.k=k;b.onclick=()=>{if(b.classList.contains('done'))return;document.querySelectorAll('.find.on').forEach(x=>x.classList.remove('on'));fOn=b;b.classList.add('on');$('#art').scrollIntoView({block:'start'})};$('#finds').append(b)});
+document.querySelectorAll('.kw').forEach(w=>w.onclick=()=>{if(!fOn||w.classList.contains('hit'))return;
+  if(w.dataset.k===fOn.dataset.k){w.classList.add('hit');fOn.classList.remove('on');fOn.classList.add('done');fOn.innerHTML=`<b>${w.textContent}</b> · ${fOn.textContent}`;win('f'+w.dataset.k);fN++;$('#findRes').textContent=fN+' of '+finds.length+' found';fOn=null;$('#finds').scrollIntoView({block:'center'})}
+  else{w.classList.add('miss');setTimeout(()=>w.classList.remove('miss'),600)}});
+
+/* translations toggle */
+$('#toggleTr').onclick=e=>{const h=$('#vocab').classList.toggle('hide');e.target.textContent=h?'Show translations':'Hide translations'};
+
+/* drag or tap matching */
+function matcher(id,pairs){const root=$('#'+id),pool=el('div','pool'),slots=el('div'),res=el('span','result');let sel=null;addTotal(pairs.length);
+  const foot=el('div','foot'),chk=el('button','btn','Check'),rst=el('button','btn ghost','Start again');chk.type=rst.type='button';foot.append(chk,rst,res);root.append(pool,slots,foot);
+  const chip=t=>{const c=el('button','chip',t);c.type='button';c.draggable=true;
+    const pick=()=>{root.querySelectorAll('.chip.sel').forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel')};
+    c.onclick=e=>{e.stopPropagation();if(sel&&sel!==c&&c.parentElement.classList.contains('drop')){const d=c.parentElement;pool.append(c);d.append(sel);sel.classList.remove('sel');sel=null}else if(sel===c){c.classList.remove('sel');sel=null}else pick()};
+    c.ondragstart=pick;return c};
+  const build=()=>{pool.innerHTML='';slots.innerHTML='';res.textContent='';sel=null;
+    shuffle(pairs).forEach(p=>pool.append(chip(p[0])));
+    shuffle(pairs).forEach(p=>{const r=el('div','slot'),d=el('div','drop');d.dataset.a=p[0];d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label','Empty space');
+      const put=()=>{if(!sel)return;if(d.firstChild)pool.append(d.firstChild);d.append(sel);sel.classList.remove('sel');sel=null};
+      d.onclick=e=>{if(e.target===d)put()};d.onkeydown=e=>{if(e.key==='Enter')put()};
+      d.ondragover=e=>{e.preventDefault();d.classList.add('over')};d.ondragleave=()=>d.classList.remove('over');d.ondrop=e=>{e.preventDefault();d.classList.remove('over');put()};
+      r.append(d,el('span','',p[1]));slots.append(r)})};
+  pool.onclick=()=>{if(sel&&sel.parentElement!==pool){pool.append(sel);sel.classList.remove('sel');sel=null}};
+  rst.onclick=build;build();
+  chk.onclick=()=>{let n=0;slots.querySelectorAll('.slot').forEach(r=>{const d=r.firstChild,ok=d.firstChild&&d.firstChild.textContent===d.dataset.a;r.classList.toggle('ok',!!ok);r.classList.toggle('bad',!ok);if(ok){n++;win(id+d.dataset.a)}});res.textContent=n+' of '+pairs.length+' correct'}}
+matcher('match1',[['a stage name','the name an artist uses instead of their real name'],['to go viral','to spread very quickly on the internet'],['a trademark','a detail that people always connect with one person'],['a demo','an early, unfinished recording of a song'],['lyrics','the words of a song'],['a collaboration','a project that two or more artists make together'],['sincere','honest, showing what you really feel'],['to release','to make a song available to the public']]);
+matcher('match2',[['out of the blue','completely unexpectedly'],['to feel blue','to feel sad'],['once in a blue moon','very rarely'],['green with envy','very jealous'],['to see red','to become very angry'],['a white lie','a small lie you tell to be kind'],['a grey area','a situation without clear rules'],['a golden opportunity','a perfect chance']]);
+
+/* gap fill */
+const gw=['charts','gained popularity','went viral','released','spontaneously','finalist','broke into','trademark'];
+const gs=[['Her dance video ___ and got two million views in a day.',2],['The band ___ their new album at midnight.',3],['The song stayed at the top of the ___ for six weeks.',0],['Nobody planned the trip. We decided ___ on Friday evening.',4],['Red lipstick is her ___. She never goes on stage without it.',7],['He did not win the show, but he was a ___.',5],['The singer ___ slowly: first in her city, then across the country.',1],['Last year a Ukrainian track ___ the global top 50.',6]];
+addTotal(gs.length);
+gs.forEach((g,i)=>{const s=`<select id="gap${i}" aria-label="Gap ${i+1}"><option value="">choose…</option>${gw.map((w,k)=>`<option value="${k}">${w}</option>`).join('')}</select>`;
+  $('#gaps').append(el('div','gap',`<span class="n">${pad(i)}</span>`+g[0].replace('___',s)))});
+$('#gapCheck').onclick=()=>{let n=0;gs.forEach((g,i)=>{const s=$('#gap'+i),ok=s.value!==''&&+s.value===g[1];s.className=ok?'ok':'bad';if(ok){n++;win('g'+i)}});$('#gapRes').textContent=n+' of '+gs.length+' correct'};
+
+/* timeline */
+const ev=['Yaroslav Karpuk is born in Stara Vyzhivka.','David Golubenko is born in Vinnytsia a few months later.','Yaroslav finishes second on “Voice Kids”.','The solo project YAKTAK starts.','“Знову” goes viral and Golubenko\'s career begins.','Golubenko plays his first solo concert in Lviv.','YAKTAK finishes fourth in the national selection for Eurovision.','The two artists release “Ультрамарин”.'];
+addTotal(ev.length);let order=shuffle(ev.map((_,i)=>i));
+function drawTl(mark){const tl=$('#tl');tl.innerHTML='';order.forEach((id,pos)=>{const li=el('li');if(mark)li.className=id===pos?'ok':'bad';li.append(el('span','',ev[id]));
+  [['▲',-1,'Move up'],['▼',1,'Move down']].forEach(([t,d,l])=>{const b=el('button','mv',t);b.type='button';b.setAttribute('aria-label',l);b.onclick=()=>{const j=pos+d;if(j<0||j>=order.length)return;[order[pos],order[j]]=[order[j],order[pos]];drawTl()};li.append(b)});tl.append(li)})}
+drawTl();
+$('#tlCheck').onclick=()=>{let n=0;order.forEach((id,pos)=>{if(id===pos){n++;win('t'+id)}});drawTl(true);$('#tlRes').textContent=n+' of '+ev.length+' in the right place'};
+
+/* vibes */
+['dreamy','energetic','mysterious','romantic','dark','nostalgic','catchy','calm','dramatic','sincere','stylish','hypnotic'].forEach(w=>{const b=el('button','vibe',w);b.type='button';b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{const on=b.getAttribute('aria-pressed')==='true',n=document.querySelectorAll('.vibe[aria-pressed="true"]').length;if(!on&&n>=5)return;b.setAttribute('aria-pressed',String(!on));$('#vibeRes').textContent=(n+(on?-1:1))+' of 5 chosen'};$('#vibes').append(b)});
+
+/* idioms in context */
+const ID=['out of the blue','feels blue','once in a blue moon','green with envy','sees red','a white lie','a grey area','a golden opportunity'];
+const idq=(q,a,x,y)=>{const o=shuffle([a,x,y]);return{q,o:o.map(k=>ID[k]),a:o.indexOf(a)}};
+mcq('idioms',[
+ idq('I had not heard from him for years, and then he called me ___.',0,2,6),
+ idq('My sister ___ every time the summer ends.',1,4,3),
+ idq('We go to the theatre ___, maybe once a year.',2,0,5),
+ idq('When she saw my backstage pass, she was ___.',3,1,6),
+ idq('My dad ___ when somebody scratches his car.',4,1,2),
+ idq('I said the haircut looked great. It was just ___.',5,7,6),
+ idq('Is it OK to film a whole concert and post it? That is ___.',6,5,0),
+ idq('A free ticket to the show in London? That is ___!',7,5,6)]);
+
+/* irregular verbs */
+const irr=['be was/were been','become became become','begin began begun','break broke broken','buy bought bought','come came come','do did done','feel felt felt','give gave given','go went gone','hear heard heard','know knew known','make made made','meet met met','see saw seen','sing sang sung','take took taken','win won won','write wrote written','lose lost lost','say said said'];
+const cols=[[],[],[]];irr.forEach((v,i)=>cols[Math.floor(i/7)].push(v));
+cols.forEach(c=>{const d=el('div');d.append(el('div','hd','<span>verb</span><span>past</span><span>3rd form</span>'));c.forEach(v=>d.append(el('div','',v.split(' ').map(x=>`<span>${x}</span>`).join(''))));$('#irr').append(d)});
+
+/* speed round: 0 = Past Simple, 1 = Present Perfect */
+const sp=shuffle([['yesterday',0],['since 2022',1],['two years ago',0],['ever',1],['last night',0],['so far',1],['in 2019',0],['already',1],['when I was a child',0],['this week',1],['on Friday',0],['never',1],['yet',1],['the other day',0]]);
+addTotal(sp.length);let si=0,sOk=0,sBusy=false;
+const spShow=()=>{const w=$('#spW');w.className='word';if(si<sp.length){w.textContent=sp[si][0];$('#spN').textContent=(si+1)+' of '+sp.length}else{w.textContent=sOk+' / '+sp.length;$('#spN').textContent='Finished';$('#spPS').disabled=$('#spPP').disabled=true}};
+const spAns=k=>{if(sBusy||si>=sp.length)return;sBusy=true;const ok=sp[si][1]===k,w=$('#spW');w.classList.add(ok?'ok':'bad');if(!ok)w.textContent=sp[si][0]+' → '+(sp[si][1]?'Present Perfect':'Past Simple');if(ok){sOk++;win('s'+si)}si++;$('#spBar').style.width=(si/sp.length*100)+'%';setTimeout(()=>{sBusy=false;spShow()},ok?450:1500)};
+$('#spPS').onclick=()=>spAns(0);$('#spPP').onclick=()=>spAns(1);spShow();
+
+mcq('g1',[
+ {q:'Golubenko ___ his career in May 2022.',o:['started','has started'],a:0,n:'“In May 2022” is a finished time.'},
+ {q:'YAKTAK ___ dozens of songs since 2022.',o:['released','has released'],a:1,n:'“Since 2022” continues until now.'},
+ {q:'The two artists ___ several songs together so far.',o:['recorded','have recorded'],a:1},
+ {q:'In 2019 Yaroslav ___ second on “Voice Kids”.',o:['came','has come'],a:0},
+ {q:'I ___ to “Ультрамарин” ten times this week already.',o:['listened','have listened'],a:1,n:'“This week” is not finished.'},
+ {q:'They ___ “Ультрамарин” in September 2025.',o:['released','have released'],a:0},
+ {q:'___ to a concert by a Ukrainian artist?',o:['Did you ever go','Have you ever been'],a:1,n:'“Ever” asks about your whole life.'},
+ {q:'When ___ their music for the first time?',o:['did you hear','have you heard'],a:0,n:'“When” asks about a finished moment.'},
+ {q:'YAKTAK ___ singing lessons since childhood.',o:['took','has taken'],a:1},
+ {q:'Golubenko ___ his first Lviv concert in June 2023.',o:['played','has played'],a:0},
+ {q:'She ___ their biggest fan for three years, and she still is.',o:['was','has been'],a:1,n:'It is still true, so Present Perfect.'},
+ {q:'We ___ the tickets yesterday.',o:['bought','have bought'],a:0},
+ {q:'The band ___ yet. The show starts at eight.',o:['didn\'t arrive','hasn\'t arrived'],a:1,n:'“Yet” = until now.'},
+ {q:'How long ___ this song?',o:['did you know','have you known'],a:1,n:'“How long” up to now takes the Present Perfect.'},
+ {q:'Look! They ___ a new video.',o:['just posted','have just posted'],a:1,n:'Fresh news with “just”.'},
+ {q:'Golubenko ___ to music school when he was a child.',o:['went','has gone'],a:0,n:'“When he was a child” is a finished period.'},
+ {q:'It is the best concert I ___.',o:['ever saw','have ever seen'],a:1,n:'The best … I have ever + 3rd form.'}]);
+const CW=['Correct','Wrong'];
+mcq('g3',[
+ {q:'“I have seen YAKTAK live last summer. Best night ever!”',o:CW,a:1,n:'I <b>saw</b> YAKTAK live last summer. “Last summer” is a finished time.'},
+ {q:'“They have known each other for years, you can hear it.”',o:CW,a:0,n:'It started in the past and is still true.'},
+ {q:'“Did you ever hear a better collab?”',o:CW,a:1,n:'<b>Have</b> you ever <b>heard</b> a better collab? “Ever” = in your whole life.'},
+ {q:'“Golubenko has started his career in 2022.”',o:CW,a:1,n:'Golubenko <b>started</b> his career in 2022.'},
+ {q:'“I haven\'t listened to the new track yet.”',o:CW,a:0,n:'“Yet” goes with the Present Perfect in negatives and questions.'},
+ {q:'“I am a fan since 2023.”',o:CW,a:1,n:'I <b>have been</b> a fan since 2023.'},
+ {q:'“When have they released it?”',o:CW,a:1,n:'When <b>did</b> they <b>release</b> it? Questions with “when” take the Past Simple.'},
+ {q:'“We\'ve just bought tickets for the show!”',o:CW,a:0,n:'Fresh news with “just”.'}]);
+
+/* build the sentence */
+const bs=['They have already released several songs together .','I have never been to their concert .','Did you watch the video last night ?','She has loved their music since 2022 .','We have just bought tickets for the show .','The song went viral two years ago .','Have you ever sung on a stage ?','He played the demo to his friend in the studio .'];
+addTotal(bs.length);
+bs.forEach((s,i)=>{const end=s.slice(-1),words=s.slice(0,-2).split(' ');const b=el('div','bld'),line=el('div','line'),bank=el('div','bank');b.dataset.a=words.join(' ');
+  const tail=el('span','',end);tail.style.color='var(--muted)';
+  let sh=shuffle(words);if(sh.join(' ')===words.join(' '))sh.reverse();
+  sh.forEach(w=>{const c=el('button','wd',w);c.type='button';c.onclick=()=>{(c.parentElement===bank?line:bank).append(c);line.append(tail);b.classList.remove('ok','bad')};bank.append(c)});
+  line.append(tail);b.append(line,bank);$('#build').append(b)});
+$('#bldCheck').onclick=()=>{let n=0;document.querySelectorAll('.bld').forEach((b,i)=>{const got=[...b.querySelectorAll('.line .wd')].map(x=>x.textContent).join(' '),ok=got===b.dataset.a;b.classList.toggle('ok',ok);b.classList.toggle('bad',!ok);if(ok){n++;win('b'+i)}});$('#bldRes').textContent=n+' of '+bs.length+' correct'};
+
+/* two truths and a lie */
+const lies=[['YAKTAK',['He has taken part in “Voice Kids”.','He has been a finalist in the Eurovision national selection.','He has won the Eurovision Song Contest.'],2,'He finished fourth in the national selection, so he has not been to Eurovision.'],['Golubenko',['He has worked as a sound engineer.','He has released several songs with YAKTAK.','He has never played a solo concert.'],2,'He played a solo concert in Lviv in June 2023.']];
+addTotal(lies.length);
+lies.forEach(([who,ss,a,why],i)=>{const t=el('div','task');t.style.marginTop='0';t.append(el('p','',`<span class="n">ROUND ${i+1}</span><b>${who}</b>: which one is the lie?`));const box=el('div','lie');let done=false;
+  ss.forEach((s,k)=>{const b=el('button','',s);b.type='button';b.onclick=()=>{if(done)return;done=true;if(k===a){b.classList.add('ok');win('lie'+i)}else{b.classList.add('bad');box.children[a].classList.add('ok')}t.append(el('p','result',why))};box.append(b)});t.append(box);$('#lies').append(t)});
+const st=['I have never been abroad.','I have met a famous person.','I have broken a bone.','I have sung karaoke.','I have never eaten sushi.','I have won a competition.','I have slept in a tent.','I have lost my phone twice.','I have never watched “Harry Potter”.','I have ridden a horse.','I have been on TV.','I have cooked dinner for ten people.','I have fallen asleep in class.','I have never been to a concert.','I have learned a dance from TikTok.','I have missed a train or a plane.'];
+st.forEach(s=>$('#starters').append(el('span','',s)));
+$('#stBtn').onclick=()=>{const all=[...$('#starters').children];all.forEach(x=>x.classList.remove('hot'));shuffle(all).slice(0,3).forEach(x=>x.classList.add('hot'))};
+
+mcq('g2',[
+ {q:'___ artists were born in 2005.',o:['Both','Neither','Either'],a:0},
+ {q:'___ of them is older than 21.',o:['Both','Neither','None'],a:1},
+ {q:'Golubenko is from Vinnytsia, ___ YAKTAK grew up in Volyn.',o:['unlike','both','whereas'],a:2},
+ {q:'___ Golubenko, YAKTAK took part in a TV talent show.',o:['Unlike','Whereas','Neither'],a:0,n:'“Unlike” + person. “Whereas” + full sentence.'},
+ {q:'The two singers have a lot in ___: age, language and romantic songs.',o:['similar','same','common'],a:2},
+ {q:'Their music styles are ___, but they are not identical.',o:['similar','common','both'],a:0},
+ {q:'Start with ___ artist you like. They are both worth your time.',o:['neither','either','both'],a:1,n:'“Either” = one or the other, it does not matter which.'},
+ {q:'For many fans, Golubenko is ___ popular as YAKTAK.',o:['so','as','than'],a:1},
+ {q:'Neither Golubenko ___ YAKTAK is from Kyiv.',o:['or','and','nor'],a:2,n:'neither … nor'},
+ {q:'Both Golubenko ___ YAKTAK write about love.',o:['and','or','nor'],a:0,n:'both … and'}]);
+
+/* photo shoot */
+const ph=[['g_moto','Golubenko with a motorbike'],['y_sofa','YAKTAK on a red sofa'],['g_back','Golubenko from behind'],['y_brick','YAKTAK by a brick wall'],['g_stand','Golubenko on a black background'],['y_vinyl','YAKTAK with a vinyl record'],['y_red','YAKTAK in red light'],['y_door','YAKTAK by an old door']];
+const phr=['He looks…','He seems…','It must be…','It might be…','In the background…','He is wearing…','It looks as if…','I guess he has just…','The mood is…','It reminds me of…'];
+const spot=i=>{document.querySelectorAll('#gal button').forEach((b,k)=>b.classList.toggle('on',k===i));$('#spotImg').src='img/'+ph[i][0]+'.jpg';$('#spotImg').alt=ph[i][1];$('#spotT').textContent='Photo '+(i+1);$('#spotUse').innerHTML=shuffle(phr).slice(0,3).map(p=>`<span>${p}</span>`).join('')};
+ph.forEach((p,i)=>{const b=el('button','',`<img src="img/${p[0]}.jpg" alt="${p[1]}">`);b.type='button';b.onclick=()=>spot(i);$('#gal').append(b)});
+let lastPh=0;spot(0);$('#spotBtn').onclick=()=>{let i;do{i=rnd(ph.length)}while(i===lastPh);lastPh=i;spot(i)};
+
+/* interview cards */
+const cards=['How did you two meet, and what was your first impression of each other?','You have both been famous since you were teenagers. What have you had to give up?','Tell us how “Ультрамарин” was born. What happened in the studio that day?','What is the difference between working alone and working on a collaboration?','Has a fan ever done something that really surprised you?','Which of your songs are you most proud of, and which one would you change?','What do you do when you have no ideas for a new song?','Where do you see yourself in ten years?','What was the worst moment you have ever had on stage?','What did your classmates say when your first song went viral?','If you were not a musician, what would you be doing now?','What have you learned from each other?'];
+let ci=0;const showCard=()=>{$('#cardQ').textContent=cards[ci];$('#cardN').textContent=`CARD ${ci+1} OF ${cards.length}`};showCard();
+$('#cardNext').onclick=()=>{ci=(ci+1)%cards.length;showCard()};
+$('#cardRnd').onclick=()=>{let i;do{i=rnd(cards.length)}while(i===ci);ci=i;showCard()};
+
+/* this or that */
+const duel=[['A stadium show','A small club concert'],['Headphones','Loud speakers'],['Lyrics','The beat'],['A solo track','A collab'],['Vinyl','Streaming'],['A sad love song','A happy love song'],['Fame at 17','Fame at 30'],['The music video','Just the audio'],['Front row','Back of the hall'],['Sing','Dance'],['One song on repeat','A new playlist every day'],['Golubenko','YAKTAK']];
+let di=0;const duelShow=()=>{const end=di>=duel.length;$('#duel').style.display=end?'none':'grid';$('#duelEnd').style.display=end?'block':'none';$('#duelN').textContent=end?'All 12 rounds done':`Round ${di+1} of ${duel.length}`;if(!end){$('#dA').textContent=duel[di][0];$('#dB').textContent=duel[di][1]}};
+const pick=k=>{$('#picks').append(el('span','',duel[di][k]));di++;duelShow()};
+$('#dA').onclick=()=>pick(0);$('#dB').onclick=()=>pick(1);$('#duelReset').onclick=()=>{di=0;$('#picks').innerHTML='';duelShow()};duelShow();
+
+/* agree / disagree */
+const ags=['TikTok decides who becomes a star today.','A singer should write their own lyrics.','Talent shows for children do more harm than good.','Collaborations are mostly about marketing, not about music.','You cannot be a serious artist at 17.','Sad love songs are better than happy ones.','An artist\'s image is as important as the music.','Ukrainian music has never been as strong as it is now.','Live concerts will always be better than any video.','Artists should stay away from politics.'];
+ags.forEach((s,i)=>{const r=el('div','ag');r.append(el('span','',`<span class="n">${pad(i)}</span>${s}`));const o=el('div','opts');
+  [['👍 Agree',''],['👎 Disagree','no']].forEach(([t,c])=>{const b=el('button','opt '+c,t);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>{[...o.children].forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+    const all=document.querySelectorAll('#agree .opt[aria-pressed="true"]'),yes=document.querySelectorAll('#agree .opt:not(.no)[aria-pressed="true"]').length;$('#agRes').textContent=`You have voted on ${all.length} of ${ags.length}. Agree: ${yes}. Disagree: ${all.length-yes}.`};o.append(b)});r.append(o);$('#agree').append(r)});
+
+/* homework: typed verbs */
+const ty=[['I ___ to a YAKTAK concert. (never / be)',['have never been',"i've never been","'ve never been"]],['They ___ “Ультрамарин” in 2025. (release)',['released']],['She ___ this song since September. (love)',['has loved',"'s loved"]],['Yaroslav ___ second in 2019. (come)',['came']],['We ___ tickets! (just / buy)',['have just bought',"'ve just bought"]],['When ___ the video? (you / see)',['did you see']],['Golubenko ___ the demo before the studio session. (write)',['wrote']],['I ___ to the new track yet. (not / listen)',["haven't listened",'have not listened']],['How long ___ their music? (you / know)',['have you known']],['He ___ his first Lviv concert in June 2023. (play)',['played']],['___ a song by heart? (you / ever / learn)',['have you ever learned','have you ever learnt']],['My friends ___ me to the concert last Saturday. (take)',['took']]];
+addTotal(ty.length);const norm=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g,' ').trim();
+ty.forEach((t,i)=>{const d=el('div','ty',`<span class="n">${pad(i)}</span>`+t[0].replace('___',`<input id="ty${i}" aria-label="Sentence ${i+1}" autocomplete="off" autocapitalize="off" spellcheck="false">`)+`<small>${t[1][0]}</small>`);$('#typed').append(d)});
+$('#tyCheck').onclick=()=>{let n=0;ty.forEach((t,i)=>{const e=$('#ty'+i),ok=t[1].includes(norm(e.value));e.className=ok?'ok':'bad';if(ok){n++;win('ty'+i)}});$('#tyRes').textContent=n+' of '+ty.length+' correct'};
+$('#tyShow').onclick=()=>document.querySelectorAll('.ty').forEach(d=>d.classList.add('show'));
+mcq('hw2',[
+ {q:'___ my brother and my sister love this band.',o:['Both','Neither','Either'],a:0},
+ {q:'I asked two friends, but ___ of them had heard the song.',o:['both','either','neither'],a:2},
+ {q:'I love concerts, ___ my best friend prefers to listen at home.',o:['unlike','whereas','either'],a:1},
+ {q:'___ her sister, Olia can\'t stand sad songs.',o:['Unlike','Whereas','Neither'],a:0},
+ {q:'We can meet on Friday or on Saturday. ___ day is fine.',o:['Both','Either','Neither'],a:1},
+ {q:'Neither the singer ___ the guitarist was on time.',o:['or','and','nor'],a:2},
+ {q:'My taste in music is very similar ___ yours.',o:['to','with','as'],a:0},
+ {q:'What do you two have ___ common?',o:['on','at','in'],a:2}]);
+mcq('hw3',[
+ idq('I did not want to hurt her, so I told ___.',5,6,7),
+ idq('Nobody expected it. The news came ___.',0,2,3),
+ idq('He ___ when the referee makes a bad decision.',4,1,3),
+ idq('This scholarship is ___. Do not miss it.',7,6,5),
+ idq('I eat fast food ___, maybe twice a year.',2,0,6),
+ idq('Her new phone made everyone ___.',3,1,4),
+ idq('He ___ in November, when the days get short.',1,4,2),
+ idq('The rules about AI in music are still ___.',6,5,7)]);
+
+/* homework: review */
+const rv=$('#review'),count=()=>{const n=(rv.value.trim().match(/\S+/g)||[]).length;$('#wc').textContent=n+(n===1?' word':' words')+(n>=120&&n<=150?' · perfect length':'')};
+rv.addEventListener('input',count);rv.addEventListener('change',count);
+$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText(rv.value);e.target.textContent='Copied'}catch{rv.select();e.target.textContent='Press Ctrl+C to copy'}};
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
