@@ -115,9 +115,9 @@ ol.talk{margin:0;padding-left:24px} ol.talk li{padding:7px 0} ol.talk li::marker
 <main class="wrap">
 
 <style>
-.warm{display:grid;grid-template-columns:1fr 380px;gap:20px;align-items:stretch}
+.warm{display:grid;grid-template-columns:1fr 440px;gap:20px;align-items:start}
 @media (max-width:800px){.warm{grid-template-columns:1fr}.warm>img{display:none}}
-.warm>img{border-radius:18px;height:100%;width:100%;object-fit:cover;object-position:center top;min-height:0}
+.warm>img{border-radius:18px;width:100%;aspect-ratio:1;object-fit:cover}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .tile{aspect-ratio:1.7;border:0;border-radius:16px;font:900 clamp(22px,4vw,32px) var(--display);background:var(--ultra);color:#fff;transition:transform .15s}
 .tile:nth-child(3n+2){background:var(--gold);color:#07080d}
@@ -135,7 +135,7 @@ ol.talk{margin:0;padding-left:24px} ol.talk li{padding:7px 0} ol.talk li::marker
     <div><div class="tiles" id="tiles"></div>
       <div class="screen qbox" id="qbox" aria-live="polite"><b>?</b><span>Your question appears here.</span></div>
       <div class="foot"><button class="btn ghost" id="warmRnd" type="button">🎲 Surprise me</button></div></div>
-    <img src="img/g_stand.jpg" alt="Golubenko standing against a black background">
+    <img src="img/duo.jpg" alt="Golubenko and YAKTAK standing back to back">
   </div>
 </section>
 
